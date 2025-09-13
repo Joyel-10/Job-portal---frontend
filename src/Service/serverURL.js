@@ -1,0 +1,1 @@
+export const serverURL = "https://job-portal-backend-8ul2.onrender.com"
